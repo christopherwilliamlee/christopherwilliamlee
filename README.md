@@ -1,60 +1,61 @@
-# 👋 Olá, sou Christopher William Lee
+# Christopher William Lee
 
-> Bioinformata com foco em análise de dados aplicados à saúde e biotecnologia.  
-> Apaixonado por **Bitcoin** ₿ e entusiasta de Blockchain
+Bioinformatician working on clinical and population genomics. PhD candidate in Pharmaceutical
+Sciences at UNICENTRO, Brazil, with a visiting period at the Max Planck Institute of Immunobiology
+and Epigenetics in Freiburg. I build reproducible analysis code: pipelines, reports and databases
+that someone other than me can run.
 
----
+## What I am building
 
-## 🧬 Bioinformática
-[![Kraken2](https://img.shields.io/badge/Kraken2-Metagenomics-blueviolet)](https://github.com/DerrickWood/kraken2)
-[![QIIME2](https://img.shields.io/badge/QIIME2-Metagenomics-6E4B7E)](https://qiime2.org/)
-[![BioBakery](https://img.shields.io/badge/BioBakery-Metagenomics-orange)](https://github.com/biobakery/)
-[![Nextflow](https://img.shields.io/badge/Nextflow-Workflow-46B3A1)](https://www.nextflow.io/)
-[![Snakemake](https://img.shields.io/badge/Snakemake-Workflow-1A5E9A)](https://snakemake.readthedocs.io/)
+**[pgx-genotype-to-report](https://github.com/christopherwilliamlee/pgx-genotype-to-report)** ·
+Python, PostgreSQL
 
----
+Pharmacogenetics from genotypes to a finished report. It calls the diplotype and phenotype of each
+pharmacogene from the CPIC tables, finds the drug recommendations that apply, matches every variant
+to its ClinPGx clinical annotation, and writes two PDFs: one in plain language for the participant
+and one for the clinician. The interesting part is calling diplotypes from *unphased* genotypes and
+being explicit about what the assay could not read. The demo participants are fictional; this is
+research code, not a clinical device.
 
-## 💻 Linguagens e Ferramentas
-[![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![R](https://img.shields.io/badge/R-Statistics-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
-[![Bash](https://img.shields.io/badge/Bash-Shell-4EAA25?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![Linux](https://img.shields.io/badge/Linux-System-FCC624?logo=linux&logoColor=black)](https://www.kernel.org/)
-[![Google Sheets](https://img.shields.io/badge/Google_Sheets-Data-34A853?logo=googlesheets&logoColor=white)](https://www.google.com/sheets/about/)
+**[cmecuttag-downstream](https://github.com/christopherwilliamlee/cmecuttag-downstream)** ·
+Nextflow, R/Bioconductor
 
-[![HTML](https://img.shields.io/badge/HTML5-Markup-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-Style-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+Downstream analysis of CUT&Tag peaks that target methylated DNA: where the peaks fall in the genome,
+how they sit relative to CpG islands, and which gene sets they are enriched for, comparing groups of
+samples. It ships synthetic test data with a signal planted on a known set of promoters, and the
+test asserts that the workflow recovers that set in the cases and not in the controls. Runs under
+Conda or Docker.
 
----
+## Guias de bioinformática, em português
 
-### 🌐 Idiomas
-![Inglês](https://img.shields.io/badge/English-Avançado-blue?style=flat-square)
-![Espanhol](https://img.shields.io/badge/Spanish-Fluente-orange?style=flat-square)
-![Português](https://img.shields.io/badge/Portuguese-Nativo-green?style=flat-square)
+I write long-form guides in Portuguese at
+**[christopherwilliamlee.github.io](https://christopherwilliamlee.github.io)** — Kraken2, QIIME 2,
+bioBakery, Conda, Docker, Nextflow, Snakemake, Git, SRA-Tools, WSL, FastQC, MultiQC, Falco and
+fastp — alongside *BIOINFO.EXE*, a visual introduction to the vocabulary of the field for people who
+are starting out.
 
----
+## Tools
 
-## 🎓 Formação Acadêmica
-- **Graduação:** Ciências Biológicas - Mutagênese Ambiental
-- **Mestrado:** Ciências - Oncogenética
-- **Doutorado (em andamento):** Farmácia – Bioinformática e Ciência de Dados
+Python · R · Bash · SQL and PostgreSQL · Nextflow · Snakemake · Docker · Conda/Mamba · Git
 
-**Áreas de especialização:**  
-Metagenômica • Transcriptômica • Ciência de Dados • Bancos de Dados
+Applied to whole-exome and whole-genome sequencing, variant calling, annotation and interpretation,
+pharmacogenetics, population genetics and metagenomics.
 
----
+## Background
 
-## 🛠️ Expertise Técnica
-- **Programação:** Python, R, Bash, HTML, CSS, JavaScript  
-- **Bioinformática:** Kraken2, Bracken, QIIME2, BioBakery  
-- **Dados:** Google Sheets, MongoDB, MySQL
+Biologist by training, MSc in Sciences (oncogenetics), now a PhD candidate in bioinformatics and
+data science. Before the terminal came years at the bench: genotoxicity assays, Sanger sequencing,
+MLPA and stem cell culture, at Itaipu Binacional, UNILA and the Itaipu Technological Park. That
+history is why I care about how a result was produced, not only about the number at the end.
 
----
+Languages: Portuguese (native), English, Spanish.
 
-## 🔗 Conecte-se
-[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-000000?logo=github&logoColor=white)](https://christopherwilliamlee.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christopher-lee-390643197/)
-[![Medium](https://img.shields.io/badge/Medium-Krakenomics-12100E?logo=medium&logoColor=white)](https://medium.com/@krakenomics)
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-007396?logo=read-the-docs&logoColor=white)](http://lattes.cnpq.br/5196836637403621)
+## Elsewhere
 
----
+[Website](https://christopherwilliamlee.github.io) ·
+[LinkedIn](https://www.linkedin.com/in/christopher-lee-390643197/) ·
+[Lattes](http://lattes.cnpq.br/5196836637403621) ·
+[Medium](https://medium.com/@krakenomics) ·
+[@krakenomics on YouTube and Instagram](https://www.youtube.com/@krakenomics.oficial)
+
+Open to collaborations, consulting and teaching.
